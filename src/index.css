@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+@import 'atropos/scss';
+
+@theme{
+    --font-Fira: 'Fira Code', monospace;
+    --font-Roboto: 'Roboto', sans-serif;
+}
+
+*{
+    scroll-behavior: smooth;
+
+}
+body,html{
+    overflow-x: hidden;
+}
